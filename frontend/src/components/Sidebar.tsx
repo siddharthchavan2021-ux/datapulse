@@ -1,4 +1,4 @@
-import { Activity, X } from 'lucide-react'
+import { X } from 'lucide-react'
 import { NAV_ITEMS } from '../data/navigation'
 import type { NavId, SystemHealthSnapshot } from '../types/dashboard'
 import { NavIcon } from './NavIcon'
@@ -38,8 +38,12 @@ export function Sidebar({ activeNav, isOpen, onSelectNav, onClose }: SidebarProp
             onClick={() => handleSelect('overview')}
             aria-label="DataPulse home"
           >
-            <span className="brand-mark" aria-hidden="true">
-              <Activity size={20} strokeWidth={2.2} />
+            <span className="brand-mark" aria-hidden="true" style={{ padding: 0, overflow: 'hidden', background: '#040C0E' }}>
+              <img
+                src="/logo.jpg"
+                alt=""
+                style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+              />
             </span>
             <span className="brand-copy">
               <strong>DataPulse</strong>
