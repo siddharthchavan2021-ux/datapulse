@@ -20,42 +20,36 @@ export const NAV_ITEMS: NavItem[] = [
     label: 'Data Discovery',
     shortDescription: 'Asset catalog, schemas, ownership & tags',
     group: 'workspace',
-    navTag: 'Demo',
   },
   {
     id: 'lineage',
     label: 'Data Lineage',
     shortDescription: 'Upstream & downstream dependency mapping',
     group: 'workspace',
-    navTag: 'Demo',
   },
   {
     id: 'observability',
     label: 'Observability',
     shortDescription: 'Freshness, volume & schema drift checks',
     group: 'workspace',
-    navTag: 'Demo',
   },
   {
     id: 'rca',
     label: 'Root Cause Analysis',
     shortDescription: 'Evidence-backed incident correlation',
     group: 'intelligence',
-    navTag: 'Demo',
   },
   {
     id: 'trust',
     label: 'Trust Center',
     shortDescription: 'Transparent data confidence assessments',
     group: 'intelligence',
-    navTag: 'Demo',
   },
   {
     id: 'governance',
     label: 'Governance',
     shortDescription: 'Policies, stewardship & sign-off history',
     group: 'intelligence',
-    navTag: 'Demo',
   },
 ]
 
