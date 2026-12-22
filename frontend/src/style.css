@@ -1,29 +1,29 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
 
 :root {
-  /* Official DataPulse Design System */
-  --dp-bg: #F2EEE7;
+  /* Official DataPulse Design System — Pure White & Near-Black */
+  --dp-bg: #FFFFFF;
   --dp-sidebar: #191820;
-  --dp-surface: #FFFCF7;
-  --dp-text: #392C26;
-  --dp-text-muted: #817267;
-  --dp-primary: #A75D43;
-  --dp-accent: #80604D;
-  --dp-success: #54816A;
-  --dp-border: #DCD3C8;
+  --dp-surface: #FFFFFF;
+  --dp-text: #191820;
+  --dp-text-muted: #737783;
+  --dp-primary: #191820;
+  --dp-accent: #C7B6E5;
+  --dp-success: #397B55;
+  --dp-border: #EAECEF;
 
-  /* Derived surface tints (strictly harmonized with official palette) */
-  --dp-surface-subtle: #F7F3EC;
-  --dp-surface-hover: #EFE9DF;
+  /* Derived surface tints */
+  --dp-surface-subtle: #F7F8FA;
+  --dp-surface-hover: #F0EFFB;
   --dp-sidebar-hover: rgba(255, 255, 255, 0.08);
   --dp-sidebar-active: rgba(240, 239, 251, 0.14);
   --dp-sidebar-border: rgba(255, 255, 255, 0.1);
   --dp-sidebar-text: #FAFAFC;
   --dp-sidebar-muted: #A1A4B0;
-  --dp-primary-hover: #914E36;
-  --dp-primary-soft: rgba(167, 93, 67, 0.11);
-  --dp-accent-soft: rgba(128, 96, 77, 0.12);
-  --dp-success-soft: rgba(84, 129, 106, 0.13);
+  --dp-primary-hover: #32313E;
+  --dp-primary-soft: #F0EFFB;
+  --dp-accent-soft: #F0EFFB;
+  --dp-success-soft: #E7F0E3;
 
   /* Typography */
   --font-display: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
