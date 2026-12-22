@@ -1,6 +1,6 @@
 import { Activity, X } from 'lucide-react'
 import { NAV_ITEMS } from '../data/navigation'
-import type { HealthState, NavId, SystemHealthSnapshot } from '../types/dashboard'
+import type { NavId, SystemHealthSnapshot } from '../types/dashboard'
 import { NavIcon } from './NavIcon'
 
 interface SidebarProps {
@@ -11,13 +11,7 @@ interface SidebarProps {
   onClose: () => void
 }
 
-function stateLabel(state: HealthState): string {
-  if (state === 'connected') return 'Online'
-  if (state === 'error') return 'Offline'
-  return 'Checking'
-}
-
-export function Sidebar({ activeNav, isOpen, health, onSelectNav, onClose }: SidebarProps) {
+export function Sidebar({ activeNav, isOpen, onSelectNav, onClose }: SidebarProps) {
   const workspaceItems = NAV_ITEMS.filter((item) => item.group === 'workspace')
   const intelligenceItems = NAV_ITEMS.filter((item) => item.group === 'intelligence')
 
@@ -120,23 +114,6 @@ export function Sidebar({ activeNav, isOpen, health, onSelectNav, onClose }: Sid
         </nav>
 
         <div className="sidebar-footer">
-          <div className="sidebar-status-box" aria-live="polite">
-            <span className="sidebar-status-title">Live Infrastructure</span>
-            <div className="sidebar-status-row">
-              <span>FastAPI</span>
-              <span className="sidebar-status-value">
-                <span className={`dot ${health.api.state}`} aria-hidden="true" />
-                {stateLabel(health.api.state)}
-              </span>
-            </div>
-            <div className="sidebar-status-row">
-              <span>PostgreSQL 16</span>
-              <span className="sidebar-status-value">
-                <span className={`dot ${health.database.state}`} aria-hidden="true" />
-                {stateLabel(health.database.state)}
-              </span>
-            </div>
-          </div>
           <div className="sidebar-meta">WCE HACKATHON 2027 · LOCAL DEV</div>
         </div>
       </aside>
