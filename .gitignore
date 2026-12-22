@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend & build outputs
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Local databases & dumps
+*.db
+*.sqlite*
+*.dump
+*.sql
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

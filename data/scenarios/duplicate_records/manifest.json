@@ -1,0 +1,16 @@
+{
+  "id": "duplicate_records",
+  "name": "Duplicate Records",
+  "severity": "warning",
+  "description": "15 duplicate order_id rows appear more than once in the same ingestion batch.",
+  "primary_table": "orders",
+  "tables": [
+    "orders"
+  ],
+  "expected_rows": 200,
+  "actual_rows": 215,
+  "issues": [
+    "15 duplicate primary keys (order_id)",
+    "Downstream revenue inflation risk"
+  ]
+}

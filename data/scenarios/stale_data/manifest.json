@@ -1,0 +1,16 @@
+{
+  "id": "stale_data",
+  "name": "Stale Data",
+  "severity": "warning",
+  "description": "Orders source has not updated for 6+ hours although updates are expected hourly.",
+  "primary_table": "orders",
+  "tables": [
+    "orders"
+  ],
+  "expected_rows": 200,
+  "actual_rows": 200,
+  "issues": [
+    "Source timestamp lag: 6h 15m (SLA: 1h)",
+    "Freshness monitor breached"
+  ]
+}

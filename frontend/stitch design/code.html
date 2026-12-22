@@ -1,0 +1,598 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operations &amp; Trust Overview — DataPulse (Modern Light)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'canvas-white': '#FFFFFF',
+            'card-slate': '#F7F9FB',
+            'card-hover': '#F1F4F8',
+            'border-subtle': '#EAECEF',
+            'ink-primary': '#1C1C1C',
+            'ink-secondary': '#525760',
+            'ink-muted': '#5F6672',
+            'pastel-blue': '#E3F5FF',
+            'pastel-lavender': '#EDEEFC',
+            'pastel-slate': '#E5ECF6',
+            'chart-lavender': '#95A4FC',
+            'chart-mint': '#BAEDBD',
+            'chart-sky': '#B1E3FF',
+            'chart-steel': '#A8C5DA',
+            'sage-green': '#2E6B4E',
+            'sage-bg': '#E6F4EC',
+            'amber-warn': '#8A5A12',
+            'amber-bg': '#FEF3DC',
+            'terracotta-err': '#9E3E26',
+            'terracotta-bg': '#FCEBE6',
+          },
+          fontFamily: {
+            'sans': ['"Inter"', 'sans-serif'],
+            'mono': ['"JetBrains Mono"', 'monospace'],
+          },
+          fontSize: {
+            'kpi': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'page-title': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+            'section-title': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-md': ['13px', { lineHeight: '19px', fontWeight: '400' }],
+            'body-sm': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+            'label-xs': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+          },
+          borderRadius: {
+            'card': '16px',
+            'control': '10px',
+            'pill': '9999px',
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-canvas-white text-ink-primary font-sans antialiased">
+
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Clean White Left Sidebar -->
+    
+
+    <!-- Center Workspace + Right Rail -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Topbar -->
+      <header class="bg-canvas-white border-b border-border-subtle px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-body-md">
+          <span class="text-ink-muted">DataPulse</span>
+          <span class="text-ink-muted">/</span>
+          <span class="text-ink-primary font-semibold">Overview</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="flex items-center gap-2 px-3 py-1.5 rounded-control bg-card-slate">
+            <span class="material-symbols-outlined text-body-md text-ink-muted" aria-hidden="true">search</span>
+            <label for="quick-search" class="sr-only">Jump to module</label>
+            <input id="quick-search" type="text" placeholder="Jump to module..." class="bg-transparent border-0 p-0 text-body-sm text-ink-primary placeholder-ink-muted focus:ring-0 w-36">
+            <kbd class="text-body-sm text-ink-muted font-mono">/</kbd>
+          </div>
+          <button type="button" aria-label="Notifications" class="w-8 h-8 rounded-control hover:bg-card-slate flex items-center justify-center text-ink-secondary">
+            <span class="material-symbols-outlined text-section-title" aria-hidden="true">notifications</span>
+          </button>
+          <button type="button" class="flex items-center gap-2 px-2.5 py-1 rounded-control bg-card-slate hover:bg-card-hover transition-colors">
+            <span class="w-6 h-6 rounded-pill bg-ink-primary text-canvas-white text-body-sm font-semibold flex items-center justify-center">NX</span>
+            <span class="text-body-sm font-medium text-ink-primary">Team NEXORA</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Demo Simulator Strip -->
+      <section aria-label="Demo simulator" class="bg-card-slate border-b border-border-subtle px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span class="inline-flex items-center gap-1.5 text-body-sm font-semibold text-ink-secondary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">science</span>
+            <span>Demo Simulator</span>
+          </span>
+          <span class="px-2.5 py-0.5 rounded-pill bg-terracotta-bg text-terracotta-err text-label-xs">Pipeline Failure</span>
+          <span class="px-2 py-0.5 rounded bg-canvas-white border border-border-subtle font-mono text-body-sm text-ink-secondary tabular-nums">BATCH-SEED-001</span>
+          <a href="#rca" class="px-2 py-0.5 rounded bg-terracotta-bg text-terracotta-err font-mono text-body-sm hover:underline tabular-nums">INC-0001</a>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" class="px-3 py-1 rounded-control bg-canvas-white border border-border-subtle text-body-sm font-medium text-ink-primary hover:bg-card-hover">Normal</button>
+          <label for="scenario-select" class="sr-only">Failure scenario</label>
+          <select id="scenario-select" class="rounded-control bg-canvas-white border border-border-subtle text-body-sm text-ink-primary py-1 pl-2.5 pr-7 focus:ring-0">
+            <option>Pipeline Failure</option>
+            <option>Business Decline</option>
+            <option>Source Unavailable</option>
+          </select>
+          <button type="button" class="px-3 py-1 rounded-control bg-ink-primary text-canvas-white text-body-sm font-medium hover:opacity-90">Simulate</button>
+          <button type="button" class="px-3 py-1 rounded-control bg-sage-green text-canvas-white text-body-sm font-medium hover:opacity-90">Recover</button>
+          <button type="button" class="px-3 py-1 rounded-control bg-canvas-white border border-border-subtle text-body-sm font-medium text-ink-secondary hover:bg-card-hover">Reset Demo</button>
+        </div>
+      </section>
+
+      <!-- Main Body + Right Rail -->
+      <div class="flex-1 flex flex-col xl:flex-row">
+        <!-- Main Content Canvas -->
+        <main class="flex-1 min-w-0 p-6 flex flex-col gap-6">
+          <!-- Page Title Row -->
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div class="flex flex-col gap-0.5">
+              <h1 class="text-page-title text-ink-primary">Operations &amp; Trust Overview</h1>
+              <p class="text-body-sm text-ink-secondary">Can I trust this data for the decision I am about to make? Live infrastructure paired with synthetic demo telemetry.</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="font-mono text-body-sm text-ink-muted tabular-nums">Updated 10:14:08</span>
+              <button type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-control bg-ink-primary text-canvas-white text-body-sm font-medium hover:opacity-90">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">refresh</span>
+                <span>Refresh</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Top 4 Pastel KPI Cards (ByeWind style) -->
+          <section aria-label="Primary trust metrics" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+            <a href="#discovery" class="rounded-card bg-pastel-blue p-5 flex flex-col justify-between gap-3 hover:opacity-95 transition-opacity">
+              <span class="text-body-sm font-medium text-ink-secondary">Total Data Assets</span>
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="text-kpi text-ink-primary tabular-nums">5</span>
+                <span class="text-body-sm text-ink-secondary">Synthetic</span>
+              </div>
+            </a>
+
+            <a href="#trust-center" class="rounded-card bg-pastel-lavender p-5 flex flex-col justify-between gap-3 hover:opacity-95 transition-opacity">
+              <span class="text-body-sm font-medium text-ink-secondary">Trusted Assets</span>
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="text-kpi text-ink-primary tabular-nums">3</span>
+                <span class="inline-flex items-center gap-1 text-body-sm font-medium text-sage-green tabular-nums">
+                  <span>60% · ≥80</span>
+                </span>
+              </div>
+            </a>
+
+            <a href="#observability" class="rounded-card bg-pastel-blue p-5 flex flex-col justify-between gap-3 hover:opacity-95 transition-opacity">
+              <span class="text-body-sm font-medium text-ink-secondary">Healthy Checks</span>
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="text-kpi text-ink-primary tabular-nums whitespace-nowrap">7/10</span>
+                <span class="text-body-sm font-medium text-sage-green tabular-nums whitespace-nowrap">70% SLA</span>
+              </div>
+            </a>
+
+            <a href="#rca" class="rounded-card bg-pastel-lavender p-5 flex flex-col justify-between gap-3 hover:opacity-95 transition-opacity">
+              <span class="text-body-sm font-medium text-ink-secondary">Active Incidents</span>
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="text-kpi text-ink-primary tabular-nums">1</span>
+                <span class="text-body-sm font-medium text-terracotta-err tabular-nums">INC-0001</span>
+              </div>
+            </a>
+          </section>
+
+          <!-- Secondary 5 KPI Strip (completing all 9 KPIs cleanly) -->
+          <section aria-label="Secondary quality and review metrics" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 items-stretch">
+            <a href="#trust-center" class="rounded-card bg-card-slate px-4 py-3 flex items-center justify-between hover:bg-card-hover transition-colors">
+              <span class="text-body-sm text-ink-secondary">Needs Attention</span>
+              <span class="text-section-title text-amber-warn tabular-nums">1</span>
+            </a>
+            <a href="#trust-center" class="rounded-card bg-card-slate px-4 py-3 flex items-center justify-between hover:bg-card-hover transition-colors">
+              <span class="text-body-sm text-ink-secondary">Low Trust</span>
+              <span class="text-section-title text-terracotta-err tabular-nums">1</span>
+            </a>
+            <a href="#observability" class="rounded-card bg-card-slate px-4 py-3 flex items-center justify-between hover:bg-card-hover transition-colors">
+              <span class="text-body-sm text-ink-secondary">Failed Checks</span>
+              <span class="text-section-title text-terracotta-err tabular-nums">2</span>
+            </a>
+            <a href="#observability" class="rounded-card bg-card-slate px-4 py-3 flex items-center justify-between hover:bg-card-hover transition-colors">
+              <span class="text-body-sm text-ink-secondary">Warning Checks</span>
+              <span class="text-section-title text-amber-warn tabular-nums">1</span>
+            </a>
+            <a href="#governance" class="rounded-card bg-card-slate px-4 py-3 flex items-center justify-between hover:bg-card-hover transition-colors">
+              <span class="text-body-sm text-ink-secondary">Pending Reviews</span>
+              <span class="text-section-title text-amber-warn tabular-nums">2</span>
+            </a>
+          </section>
+
+          <!-- Middle Row: Spline Trend Chart (8 cols) + Distribution Bars (4 cols) -->
+          <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+            <!-- Smooth Dual-Spline Chart Card -->
+            <article class="lg:col-span-8 rounded-card bg-card-slate p-5 flex flex-col justify-between gap-4">
+              <header class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-4">
+                  <h2 class="text-section-title text-ink-primary">Trust Score Trend</h2>
+                  <span class="text-body-sm text-ink-muted">Monitor Volume</span>
+                  <span class="text-body-sm text-ink-muted">SLA Status</span>
+                </div>
+                <div class="flex items-center gap-4 text-body-sm text-ink-secondary">
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-pill bg-ink-primary" aria-hidden="true"></span>
+                    <span>Current Batch</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-pill bg-chart-steel" aria-hidden="true"></span>
+                    <span>Baseline</span>
+                  </span>
+                </div>
+              </header>
+
+              <div class="w-full overflow-hidden">
+                <svg viewBox="0 0 600 200" class="w-full h-48" role="img" aria-label="Trust score trend line chart showing current batch dip to 78 versus 92 baseline">
+                  <!-- Y-axis labels -->
+                  <text x="8" y="25" fill="#767C87" font-size="11" font-family="Inter, sans-serif">100</text>
+                  <text x="12" y="70" fill="#767C87" font-size="11" font-family="Inter, sans-serif">75</text>
+                  <text x="12" y="115" fill="#767C87" font-size="11" font-family="Inter, sans-serif">50</text>
+                  <text x="12" y="160" fill="#767C87" font-size="11" font-family="Inter, sans-serif">25</text>
+                  <!-- Subtle horizontal guides -->
+                  <line x1="40" y1="22" x2="585" y2="22" stroke="#EAECEF" stroke-width="1"></line>
+                  <line x1="40" y1="67" x2="585" y2="67" stroke="#EAECEF" stroke-width="1"></line>
+                  <line x1="40" y1="112" x2="585" y2="112" stroke="#EAECEF" stroke-width="1"></line>
+                  <line x1="40" y1="157" x2="585" y2="157" stroke="#EAECEF" stroke-width="1"></line>
+                  <!-- Dashed Baseline Curve -->
+                  <path d="M 45 45 C 120 42, 180 48, 250 40 C 320 32, 390 44, 460 36 C 510 32, 550 38, 580 35" fill="none" stroke="#A8C5DA" stroke-width="2" stroke-dasharray="4 4"></path>
+                  <!-- Solid Current Batch Curve -->
+                  <path d="M 45 48 C 110 46, 170 50, 240 46 C 300 42, 360 95, 420 112 C 480 128, 530 85, 580 76" fill="none" stroke="#1C1C1C" stroke-width="2.2"></path>
+                  <!-- X-axis labels -->
+                  <text x="50" y="188" fill="#767C87" font-size="11" font-family="Inter, sans-serif">09:00</text>
+                  <text x="145" y="188" fill="#767C87" font-size="11" font-family="Inter, sans-serif">09:15</text>
+                  <text x="240" y="188" fill="#767C87" font-size="11" font-family="Inter, sans-serif">09:30</text>
+                  <text x="335" y="188" fill="#767C87" font-size="11" font-family="Inter, sans-serif">09:45</text>
+                  <text x="430" y="188" fill="#767C87" font-size="11" font-family="Inter, sans-serif">10:00</text>
+                  <text x="525" y="188" fill="#767C87" font-size="11" font-family="Inter, sans-serif">10:15</text>
+                </svg>
+              </div>
+            </article>
+
+            <!-- Trust & Monitoring Distribution (Segmented Bars) -->
+            <article class="lg:col-span-4 rounded-card bg-card-slate p-5 flex flex-col justify-between gap-4">
+              <header class="flex items-center justify-between gap-2">
+                <h2 class="text-section-title text-ink-primary">Trust Distribution</h2>
+                <span class="text-body-sm text-ink-muted tabular-nums">Avg 78/100</span>
+              </header>
+
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-3">
+                  <span class="text-body-sm text-ink-secondary w-24 shrink-0">Trusted</span>
+                  <div class="flex-1 h-1.5 rounded-pill bg-border-subtle overflow-hidden">
+                    <div class="h-full rounded-pill bg-ink-primary w-3/5"></div>
+                  </div>
+                  <span class="font-mono text-body-sm text-ink-primary tabular-nums">3/5</span>
+                </div>
+                <div class="flex items-center justify-between gap-3">
+                  <span class="text-body-sm text-ink-secondary w-24 shrink-0">Attention</span>
+                  <div class="flex-1 h-1.5 rounded-pill bg-border-subtle overflow-hidden">
+                    <div class="h-full rounded-pill bg-chart-lavender w-1/5"></div>
+                  </div>
+                  <span class="font-mono text-body-sm text-ink-primary tabular-nums">1/5</span>
+                </div>
+                <div class="flex items-center justify-between gap-3">
+                  <span class="text-body-sm text-ink-secondary w-24 shrink-0">Low Trust</span>
+                  <div class="flex-1 h-1.5 rounded-pill bg-border-subtle overflow-hidden">
+                    <div class="h-full rounded-pill bg-terracotta-err w-1/5"></div>
+                  </div>
+                  <span class="font-mono text-body-sm text-ink-primary tabular-nums">1/5</span>
+                </div>
+                <hr class="border-border-subtle my-0.5">
+                <div class="flex items-center justify-between gap-3">
+                  <span class="text-body-sm text-ink-secondary w-24 shrink-0">Healthy</span>
+                  <div class="flex-1 h-1.5 rounded-pill bg-border-subtle overflow-hidden">
+                    <div class="h-full rounded-pill bg-sage-green w-[70%]"></div>
+                  </div>
+                  <span class="font-mono text-body-sm text-ink-primary tabular-nums">7/10</span>
+                </div>
+                <div class="flex items-center justify-between gap-3">
+                  <span class="text-body-sm text-ink-secondary w-24 shrink-0">Warning</span>
+                  <div class="flex-1 h-1.5 rounded-pill bg-border-subtle overflow-hidden">
+                    <div class="h-full rounded-pill bg-amber-warn w-[10%]"></div>
+                  </div>
+                  <span class="font-mono text-body-sm text-ink-primary tabular-nums">1/10</span>
+                </div>
+                <div class="flex items-center justify-between gap-3">
+                  <span class="text-body-sm text-ink-secondary w-24 shrink-0">Failed</span>
+                  <div class="flex-1 h-1.5 rounded-pill bg-border-subtle overflow-hidden">
+                    <div class="h-full rounded-pill bg-terracotta-err w-1/5"></div>
+                  </div>
+                  <span class="font-mono text-body-sm text-ink-primary tabular-nums">2/10</span>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Bottom Charts Row: Vertical Bar Chart (6 cols) + Donut Chart (6 cols) -->
+          <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+            <!-- Asset Health by Table (Vertical Rounded Bars) -->
+            <article class="lg:col-span-6 rounded-card bg-card-slate p-5 flex flex-col justify-between gap-4">
+              <header class="flex items-center justify-between">
+                <h2 class="text-section-title text-ink-primary">Health Score by Asset</h2>
+                <span class="text-body-sm text-ink-muted">Live DB</span>
+              </header>
+
+              <div class="w-full">
+                <svg viewBox="0 0 420 175" class="w-full h-44" role="img" aria-label="Asset health scores: raw_orders 52, raw_customers 94, raw_payments 91, stg_orders 74, daily_rev 88">
+                  <text x="4" y="25" fill="#767C87" font-size="11" font-family="Inter, sans-serif">100</text>
+                  <text x="8" y="80" fill="#767C87" font-size="11" font-family="Inter, sans-serif">50</text>
+                  <text x="14" y="135" fill="#767C87" font-size="11" font-family="Inter, sans-serif">0</text>
+                  <!-- Bars -->
+                  <rect x="48" y="74" width="32" height="62" rx="8" fill="#95A4FC"></rect>
+                  <rect x="122" y="20" width="32" height="116" rx="8" fill="#BAEDBD"></rect>
+                  <rect x="196" y="24" width="32" height="112" rx="8" fill="#1C1C1C"></rect>
+                  <rect x="270" y="45" width="32" height="91" rx="8" fill="#B1E3FF"></rect>
+                  <rect x="344" y="28" width="32" height="108" rx="8" fill="#A8C5DA"></rect>
+                  <!-- Labels -->
+                  <text x="64" y="156" text-anchor="middle" fill="#767C87" font-size="11" font-family="Inter, sans-serif">orders</text>
+                  <text x="138" y="156" text-anchor="middle" fill="#767C87" font-size="11" font-family="Inter, sans-serif">customers</text>
+                  <text x="212" y="156" text-anchor="middle" fill="#767C87" font-size="11" font-family="Inter, sans-serif">payments</text>
+                  <text x="286" y="156" text-anchor="middle" fill="#767C87" font-size="11" font-family="Inter, sans-serif">stg_orders</text>
+                  <text x="360" y="156" text-anchor="middle" fill="#767C87" font-size="11" font-family="Inter, sans-serif">daily_rev</text>
+                </svg>
+              </div>
+            </article>
+
+            <!-- Quality Check Breakdown (Donut Chart) -->
+            <article class="lg:col-span-6 rounded-card bg-card-slate p-5 flex flex-col justify-between gap-4">
+              <header class="flex items-center justify-between">
+                <h2 class="text-section-title text-ink-primary">Quality Check Breakdown</h2>
+                <span class="text-body-sm text-ink-muted">10 Monitors</span>
+              </header>
+
+              <div class="flex flex-wrap items-center justify-around gap-4 py-2">
+                <svg viewBox="0 0 140 140" class="w-36 h-36 shrink-0" role="img" aria-label="Donut chart: 70% Healthy, 20% Failed, 10% Warning">
+                  <circle cx="70" cy="70" r="46" fill="none" stroke="#1C1C1C" stroke-width="22" stroke-dasharray="202 289" stroke-dashoffset="0" transform="rotate(-90 70 70)"></circle>
+                  <circle cx="70" cy="70" r="46" fill="none" stroke="#B1E3FF" stroke-width="22" stroke-dasharray="58 289" stroke-dashoffset="-202" transform="rotate(-90 70 70)"></circle>
+                  <circle cx="70" cy="70" r="46" fill="none" stroke="#BAEDBD" stroke-width="22" stroke-dasharray="29 289" stroke-dashoffset="-260" transform="rotate(-90 70 70)"></circle>
+                </svg>
+
+                <div class="flex flex-col gap-3 min-w-[170px]">
+                  <div class="flex items-center justify-between gap-4">
+                    <span class="inline-flex items-center gap-2 text-body-sm text-ink-primary">
+                      <span class="w-2.5 h-2.5 rounded-pill bg-ink-primary" aria-hidden="true"></span>
+                      <span>Healthy Checks</span>
+                    </span>
+                    <span class="font-mono text-body-sm text-ink-primary tabular-nums">70.0%</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-4">
+                    <span class="inline-flex items-center gap-2 text-body-sm text-ink-primary">
+                      <span class="w-2.5 h-2.5 rounded-pill bg-chart-sky" aria-hidden="true"></span>
+                      <span>Failed Checks</span>
+                    </span>
+                    <span class="font-mono text-body-sm text-ink-primary tabular-nums">20.0%</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-4">
+                    <span class="inline-flex items-center gap-2 text-body-sm text-ink-primary">
+                      <span class="w-2.5 h-2.5 rounded-pill bg-chart-mint" aria-hidden="true"></span>
+                      <span>Warning Checks</span>
+                    </span>
+                    <span class="font-mono text-body-sm text-ink-primary tabular-nums">10.0%</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Recent Governance Decisions Table -->
+          <article class="rounded-card bg-card-slate p-5 flex flex-col gap-4">
+            <header class="flex items-center justify-between gap-3">
+              <h2 class="text-section-title text-ink-primary">Recent Governance Decisions</h2>
+              <span class="px-2.5 py-0.5 rounded-pill bg-canvas-white border border-border-subtle text-body-sm text-ink-secondary">Audit Trail</span>
+            </header>
+
+            <div class="w-full overflow-x-auto bg-canvas-white rounded-control border border-border-subtle">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-border-subtle">
+                    <th scope="col" class="px-4 py-2.5 text-body-sm font-semibold text-ink-muted">Time</th>
+                    <th scope="col" class="px-4 py-2.5 text-body-sm font-semibold text-ink-muted">Asset</th>
+                    <th scope="col" class="px-4 py-2.5 text-body-sm font-semibold text-ink-muted">Finding</th>
+                    <th scope="col" class="px-4 py-2.5 text-body-sm font-semibold text-ink-muted">Decision</th>
+                    <th scope="col" class="px-4 py-2.5 text-body-sm font-semibold text-ink-muted">Reviewer</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border-subtle">
+                  <tr class="hover:bg-card-slate transition-colors">
+                    <td class="px-4 py-2.5 font-mono text-body-sm text-ink-muted tabular-nums">10:09:42</td>
+                    <td class="px-4 py-2.5 font-mono text-body-sm text-ink-primary">raw_orders</td>
+                    <td class="px-4 py-2.5 text-body-sm text-ink-primary">Hold daily revenue publish until source batch reconciles</td>
+                    <td class="px-4 py-2.5">
+                      <span class="px-2.5 py-0.5 rounded-pill bg-terracotta-bg text-terracotta-err text-label-xs">Rejected</span>
+                    </td>
+                    <td class="px-4 py-2.5 text-body-sm text-ink-secondary">A. Kulkarni</td>
+                  </tr>
+                  <tr class="hover:bg-card-slate transition-colors">
+                    <td class="px-4 py-2.5 font-mono text-body-sm text-ink-muted tabular-nums">09:51:18</td>
+                    <td class="px-4 py-2.5 font-mono text-body-sm text-ink-primary">stg_orders_enriched</td>
+                    <td class="px-4 py-2.5 text-body-sm text-ink-primary">Verify join key completeness after upstream delay</td>
+                    <td class="px-4 py-2.5">
+                      <span class="inline-block whitespace-nowrap px-2.5 py-0.5 rounded-pill bg-amber-bg text-amber-warn text-label-xs">Needs Review</span>
+                    </td>
+                    <td class="px-4 py-2.5 text-body-sm text-ink-secondary">R. Deshmukh</td>
+                  </tr>
+                  <tr class="hover:bg-card-slate transition-colors">
+                    <td class="px-4 py-2.5 font-mono text-body-sm text-ink-muted tabular-nums">09:15:04</td>
+                    <td class="px-4 py-2.5 font-mono text-body-sm text-ink-primary">raw_payments</td>
+                    <td class="px-4 py-2.5 text-body-sm text-ink-primary">Confirm settlement currency schema compliance</td>
+                    <td class="px-4 py-2.5">
+                      <span class="px-2.5 py-0.5 rounded-pill bg-sage-bg text-sage-green text-label-xs">Approved</span>
+                    </td>
+                    <td class="px-4 py-2.5 text-body-sm text-ink-secondary">M. Joshi</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Platform Modules Shortcuts -->
+          <section aria-label="Platform modules" class="flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-section-title text-ink-primary">Platform Modules</h2>
+              <span class="text-body-sm text-ink-muted">Synthetic Demo Data</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 items-stretch">
+              <a href="#discovery" class="rounded-card bg-card-slate p-4 flex flex-col justify-between gap-2 hover:bg-card-hover transition-colors">
+                <div class="flex items-center justify-between">
+                  <span class="text-body-md font-semibold text-ink-primary">Data Discovery</span>
+                  <span class="material-symbols-outlined text-body-md text-ink-muted" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="text-body-sm text-ink-secondary">Cataloged schemas, owners, and upstream/downstream links.</p>
+              </a>
+              <a href="#lineage" class="rounded-card bg-card-slate p-4 flex flex-col justify-between gap-2 hover:bg-card-hover transition-colors">
+                <div class="flex items-center justify-between">
+                  <span class="text-body-md font-semibold text-ink-primary">Data Lineage</span>
+                  <span class="material-symbols-outlined text-body-md text-ink-muted" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="text-body-sm text-ink-secondary">Interactive DAG and incident blast-radius overlay.</p>
+              </a>
+              <a href="#observability" class="rounded-card bg-card-slate p-4 flex flex-col justify-between gap-2 hover:bg-card-hover transition-colors">
+                <div class="flex items-center justify-between">
+                  <span class="text-body-md font-semibold text-ink-primary">Observability</span>
+                  <span class="material-symbols-outlined text-body-md text-ink-muted" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="text-body-sm text-ink-secondary">Freshness, volume monitors, and reconciliation engine.</p>
+              </a>
+              <a href="#rca" class="rounded-card bg-card-slate p-4 flex flex-col justify-between gap-2 hover:bg-card-hover transition-colors">
+                <div class="flex items-center justify-between">
+                  <span class="text-body-md font-semibold text-ink-primary">Root Cause Analysis</span>
+                  <span class="material-symbols-outlined text-body-md text-ink-muted" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="text-body-sm text-ink-secondary">4-factor plausibility ranking and incident lifecycle.</p>
+              </a>
+              <a href="#trust-center" class="rounded-card bg-card-slate p-4 flex flex-col justify-between gap-2 hover:bg-card-hover transition-colors">
+                <div class="flex items-center justify-between">
+                  <span class="text-body-md font-semibold text-ink-primary">Trust Center</span>
+                  <span class="material-symbols-outlined text-body-md text-ink-muted" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="text-body-sm text-ink-secondary">100-pt health breakdown and purpose-aware guidance.</p>
+              </a>
+              <a href="#governance" class="rounded-card bg-card-slate p-4 flex flex-col justify-between gap-2 hover:bg-card-hover transition-colors">
+                <div class="flex items-center justify-between">
+                  <span class="text-body-md font-semibold text-ink-primary">Governance</span>
+                  <span class="material-symbols-outlined text-body-md text-ink-muted" aria-hidden="true">arrow_forward</span>
+                </div>
+                <p class="text-body-sm text-ink-secondary">Human-in-the-loop sign-offs and append-only audit.</p>
+              </a>
+            </div>
+          </section>
+        </main>
+
+        <!-- Right-Hand Activity & Notifications Rail (ByeWind style) -->
+        <aside class="w-full xl:w-72 shrink-0 bg-canvas-white border-t xl:border-t-0 xl:border-l border-border-subtle p-5 flex flex-col gap-6">
+          <!-- Incidents / Notifications -->
+          <section class="flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-section-title text-ink-primary">Incidents</h2>
+              <span class="px-2 py-0.5 rounded-pill bg-terracotta-bg text-terracotta-err text-label-xs">1 Active</span>
+            </div>
+            <div class="flex flex-col gap-3">
+              <a href="#rca" class="flex items-start gap-2.5 group">
+                <span class="w-6 h-6 rounded-control bg-terracotta-bg text-terracotta-err flex items-center justify-center shrink-0 mt-0.5">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">error</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="text-body-sm font-medium text-ink-primary group-hover:underline">INC-0001: raw_orders delay</span>
+                  <span class="text-body-sm text-ink-muted tabular-nums">10:08:14 · 2 assets</span>
+                </div>
+              </a>
+              <a href="#rca" class="flex items-start gap-2.5 group">
+                <span class="w-6 h-6 rounded-control bg-sage-bg text-sage-green flex items-center justify-center shrink-0 mt-0.5">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="text-body-sm font-medium text-ink-primary group-hover:underline">INC-0000: Seed verified</span>
+                  <span class="text-body-sm text-ink-muted tabular-nums">09:42:00 · Resolved</span>
+                </div>
+              </a>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <a href="#trust-center" class="px-2.5 py-1 rounded-pill bg-terracotta-bg text-terracotta-err font-mono text-body-sm tabular-nums">raw_orders · 52</a>
+              <a href="#trust-center" class="px-2.5 py-1 rounded-pill bg-amber-bg text-amber-warn font-mono text-body-sm tabular-nums">stg_orders · 74</a>
+            </div>
+          </section>
+
+          <!-- Recent Activity -->
+          <section class="flex flex-col gap-3">
+            <h2 class="text-section-title text-ink-primary">Activities</h2>
+            <ul class="flex flex-col gap-3">
+              <li class="flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-pill bg-sage-green mt-1.5 shrink-0" aria-hidden="true"></span>
+                <div class="flex flex-col">
+                  <span class="text-body-sm text-ink-primary">FastAPI &amp; DB heartbeat verified</span>
+                  <span class="text-body-sm text-ink-muted tabular-nums">Just now · 14ms / 6ms</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-pill bg-terracotta-err mt-1.5 shrink-0" aria-hidden="true"></span>
+                <div class="flex flex-col">
+                  <span class="text-body-sm text-ink-primary">Rejected publish on raw_orders</span>
+                  <span class="text-body-sm text-ink-muted tabular-nums">10:09:42 · A. Kulkarni</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-pill bg-chart-lavender mt-1.5 shrink-0" aria-hidden="true"></span>
+                <div class="flex flex-col">
+                  <span class="text-body-sm text-ink-primary">Simulated Pipeline Failure</span>
+                  <span class="text-body-sm text-ink-muted tabular-nums">10:08:14 · BATCH-SEED-001</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-pill bg-sage-green mt-1.5 shrink-0" aria-hidden="true"></span>
+                <div class="flex flex-col">
+                  <span class="text-body-sm text-ink-primary">Evaluated 10 quality monitors</span>
+                  <span class="text-body-sm text-ink-muted tabular-nums">10:05:00 · 5 assets</span>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <!-- System Health & Reviewers -->
+          <section class="flex flex-col gap-3">
+            <h2 class="text-section-title text-ink-primary">System &amp; Reviewers</h2>
+            <div class="rounded-control bg-card-slate p-3 flex flex-col gap-2">
+              <div class="flex items-center justify-between text-body-sm">
+                <span class="text-ink-secondary">FastAPI</span>
+                <span class="font-mono text-sage-green tabular-nums">14 ms · Online</span>
+              </div>
+              <div class="flex items-center justify-between text-body-sm">
+                <span class="text-ink-secondary">PostgreSQL 16</span>
+                <span class="font-mono text-sage-green tabular-nums">6 ms · Online</span>
+              </div>
+            </div>
+            <div class="flex flex-col gap-2 pt-1">
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-pill bg-pastel-blue text-ink-primary text-body-sm font-semibold flex items-center justify-center">AK</span>
+                <span class="text-body-sm text-ink-primary">A. Kulkarni</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-pill bg-pastel-lavender text-ink-primary text-body-sm font-semibold flex items-center justify-center">RD</span>
+                <span class="text-body-sm text-ink-primary">R. Deshmukh</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-pill bg-sage-bg text-sage-green text-body-sm font-semibold flex items-center justify-center">MJ</span>
+                <span class="text-body-sm text-ink-primary">M. Joshi</span>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+
+      <!-- Footer -->
+      <footer class="border-t border-border-subtle bg-canvas-white px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+        <span class="font-mono text-body-sm text-ink-muted">DATAPULSE · TEAM NEXORA · WCE HACKATHON 2027 (PS02)</span>
+        <span class="text-body-sm text-ink-muted">Live backend APIs &amp; PostgreSQL · Simulated demo telemetry</span>
+      </footer>
+    </div>
+  </div>
+
+
+
+</body></html>

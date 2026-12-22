@@ -1,0 +1,16 @@
+{
+  "id": "invalid_values",
+  "name": "Invalid Values",
+  "severity": "warning",
+  "description": "Order items contain negative quantities (5 rows) and negative unit prices (4 rows).",
+  "primary_table": "order_items",
+  "tables": [
+    "order_items"
+  ],
+  "expected_rows": 356,
+  "actual_rows": 356,
+  "issues": [
+    "Negative quantity detected (5 rows)",
+    "Negative unit price detected (4 rows)"
+  ]
+}

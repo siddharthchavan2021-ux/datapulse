@@ -1,0 +1,16 @@
+{
+  "id": "missing_records",
+  "name": "Missing Records",
+  "severity": "critical",
+  "description": "Incomplete ingestion batch: only 60 of 200 expected order rows arrived (30% completeness).",
+  "primary_table": "orders",
+  "tables": [
+    "orders"
+  ],
+  "expected_rows": 200,
+  "actual_rows": 60,
+  "issues": [
+    "140 records missing from source batch",
+    "Volume drop: -70% vs expected"
+  ]
+}

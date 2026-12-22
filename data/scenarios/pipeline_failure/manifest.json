@@ -1,0 +1,16 @@
+{
+  "id": "pipeline_failure",
+  "name": "Pipeline Failure",
+  "severity": "critical",
+  "description": "Payments ingestion job failed mid-run due to upstream timeout, leaving only 45 of 200 records.",
+  "primary_table": "payments",
+  "tables": [
+    "payments"
+  ],
+  "expected_rows": 200,
+  "actual_rows": 45,
+  "issues": [
+    "Job PIPE-PAYMENTS-INGEST exited with UPSTREAM_TIMEOUT",
+    "155 payment rows missing"
+  ]
+}

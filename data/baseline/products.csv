@@ -1,0 +1,41 @@
+product_id,category,product_name,unit_price
+PROD-001,Electronics,Wireless Mouse v1,3822.69
+PROD-002,Electronics,USB-C Hub v2,3822.68
+PROD-003,Electronics,Bluetooth Speaker v3,3551.18
+PROD-004,Electronics,Mechanical Keyboard v4,4449.91
+PROD-005,Electronics,Wireless Mouse v5,3279.54
+PROD-006,Electronics,USB-C Hub v6,2920.74
+PROD-007,Electronics,Bluetooth Speaker v7,1115.74
+PROD-008,Electronics,Mechanical Keyboard v8,593.65
+PROD-009,Electronics,Wireless Mouse v9,395.82
+PROD-010,Electronics,USB-C Hub v10,880.95
+PROD-011,Apparel,Cotton Tee v1,4384.83
+PROD-012,Apparel,Denim Jacket v2,1486.04
+PROD-013,Apparel,Running Shoes v3,2169.65
+PROD-014,Apparel,Canvas Cap v4,2461.23
+PROD-015,Apparel,Cotton Tee v5,848.22
+PROD-016,Apparel,Denim Jacket v6,910.14
+PROD-017,Apparel,Running Shoes v7,3362.11
+PROD-018,Apparel,Canvas Cap v8,3447.84
+PROD-019,Apparel,Cotton Tee v9,291.16
+PROD-020,Apparel,Denim Jacket v10,375.22
+PROD-021,Home,Ceramic Mug v1,4307.7
+PROD-022,Home,Desk Lamp v2,3562.21
+PROD-023,Home,Throw Pillow v3,2893.9
+PROD-024,Home,Water Bottle v4,4007.05
+PROD-025,Home,Ceramic Mug v5,4194.07
+PROD-026,Home,Desk Lamp v6,656.35
+PROD-027,Home,Throw Pillow v7,4027.72
+PROD-028,Home,Water Bottle v8,948.88
+PROD-029,Home,Ceramic Mug v9,2586.17
+PROD-030,Home,Desk Lamp v10,3282.14
+PROD-031,Books,Data Engineering 101 v1,1955.6
+PROD-032,Books,SQL Cookbook v2,3070.28
+PROD-033,Books,System Design v3,1739.55
+PROD-034,Books,Clean Code v4,4833.22
+PROD-035,Books,Data Engineering 101 v5,1079.08
+PROD-036,Books,SQL Cookbook v6,1624.89
+PROD-037,Books,System Design v7,3375.03
+PROD-038,Books,Clean Code v8,2363.09
+PROD-039,Books,Data Engineering 101 v9,462.94
+PROD-040,Books,SQL Cookbook v10,1865.61

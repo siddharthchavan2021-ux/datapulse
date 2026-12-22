@@ -1,0 +1,16 @@
+{
+  "id": "schema_change",
+  "name": "Schema Change",
+  "severity": "critical",
+  "description": "Required customer_id became nullable (20 empty values) and unexpected column order_channel was added.",
+  "primary_table": "orders",
+  "tables": [
+    "orders"
+  ],
+  "expected_rows": 200,
+  "actual_rows": 200,
+  "issues": [
+    "NOT NULL violation on customer_id (20 rows)",
+    "Unexpected column added: order_channel"
+  ]
+}

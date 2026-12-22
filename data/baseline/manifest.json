@@ -1,0 +1,18 @@
+{
+  "id": "baseline",
+  "name": "Clean Baseline",
+  "severity": "healthy",
+  "description": "Referentially consistent retail/e-commerce dataset across all 6 core business tables.",
+  "primary_table": "orders",
+  "tables": [
+    "customers",
+    "sellers",
+    "products",
+    "orders",
+    "order_items",
+    "payments"
+  ],
+  "expected_rows": 200,
+  "actual_rows": 200,
+  "issues": []
+}
