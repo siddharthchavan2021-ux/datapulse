@@ -3,7 +3,7 @@
 :root {
   /* Official DataPulse Design System */
   --dp-bg: #F2EEE7;
-  --dp-sidebar: #392C26;
+  --dp-sidebar: #191820;
   --dp-surface: #FFFCF7;
   --dp-text: #392C26;
   --dp-text-muted: #817267;
@@ -15,11 +15,11 @@
   /* Derived surface tints (strictly harmonized with official palette) */
   --dp-surface-subtle: #F7F3EC;
   --dp-surface-hover: #EFE9DF;
-  --dp-sidebar-hover: rgba(255, 252, 247, 0.08);
-  --dp-sidebar-active: rgba(255, 252, 247, 0.13);
-  --dp-sidebar-border: rgba(220, 211, 200, 0.16);
-  --dp-sidebar-text: #F2EEE7;
-  --dp-sidebar-muted: #CBBFB3;
+  --dp-sidebar-hover: rgba(255, 255, 255, 0.08);
+  --dp-sidebar-active: rgba(240, 239, 251, 0.14);
+  --dp-sidebar-border: rgba(255, 255, 255, 0.1);
+  --dp-sidebar-text: #FAFAFC;
+  --dp-sidebar-muted: #A1A4B0;
   --dp-primary-hover: #914E36;
   --dp-primary-soft: rgba(167, 93, 67, 0.11);
   --dp-accent-soft: rgba(128, 96, 77, 0.12);
