@@ -1,19 +1,19 @@
 /* Modern Light Data Lineage Theme (Stitch Design System) */
 .dl-modern-theme {
-  --dp-bg: #ffffff;
+  --dp-bg: #fafafc;
   --dp-surface: #ffffff;
-  --dp-surface-subtle: #f7f9fb;
-  --dp-surface-hover: #f1f4f8;
-  --dp-text: #1c1c1c;
-  --dp-text-muted: #5f6672;
+  --dp-surface-subtle: #f7f8fa;
+  --dp-surface-hover: #f0effb;
+  --dp-text: #191820;
+  --dp-text-muted: #737783;
   --dp-border: #eaecef;
-  --dp-primary: #1c1c1c;
+  --dp-primary: #191820;
   --dp-primary-hover: #323232;
-  --dp-primary-soft: #edeefc;
-  --dp-accent: #525760;
-  --dp-accent-soft: #f7f9fb;
-  --dp-success: #2e6b4e;
-  --dp-success-soft: #e6f4ec;
+  --dp-primary-soft: #f0effb;
+  --dp-accent: #c7b6e5;
+  --dp-accent-soft: #f7f8fa;
+  --dp-success: #397b55;
+  --dp-success-soft: #e7f0e3;
   --font-display: 'Inter', system-ui, -apple-system, sans-serif;
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;

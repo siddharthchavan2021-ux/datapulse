@@ -1,17 +1,17 @@
 /* Modern Light Scenario Dataset Selector (Stitch Design System) */
 .sc-modern-shell {
   --sc-canvas: #ffffff;
-  --sc-slate: #f7f9fb;
-  --sc-slate-hover: #f1f4f8;
+  --sc-slate: #fafafc;
+  --sc-slate-hover: #f7f8fa;
   --sc-border: #eaecef;
-  --sc-ink: #1c1c1c;
-  --sc-ink-2: #525760;
-  --sc-ink-muted: #5f6672;
-  --sc-blue: #e3f5ff;
-  --sc-lavender: #edeefc;
-  --sc-chart-lavender: #95a4fc;
-  --sc-sage: #2e6b4e;
-  --sc-sage-bg: #e6f4ec;
+  --sc-ink: #191820;
+  --sc-ink-2: #737783;
+  --sc-ink-muted: #737783;
+  --sc-blue: #dcecf8;
+  --sc-lavender: #f0effb;
+  --sc-chart-lavender: #c7b6e5;
+  --sc-sage: #397b55;
+  --sc-sage-bg: #e7f0e3;
   --sc-amber: #8a5a12;
   --sc-amber-bg: #fef3dc;
   --sc-err: #9e3e26;

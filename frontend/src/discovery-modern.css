@@ -1,18 +1,18 @@
 /* Modern Light Data Discovery Page (Stitch Design System) */
 .dd-modern-shell {
   --dd-canvas: #ffffff;
-  --dd-slate: #f7f9fb;
-  --dd-slate-hover: #f1f4f8;
+  --dd-slate: #fafafc;
+  --dd-slate-hover: #f7f8fa;
   --dd-border: #eaecef;
-  --dd-ink: #1c1c1c;
-  --dd-ink-2: #525760;
-  --dd-ink-muted: #5f6672;
-  --dd-pastel-blue: #e3f5ff;
-  --dd-pastel-lavender: #edeefc;
-  --dd-pastel-slate: #e5ecf6;
-  --dd-chart-lavender: #95a4fc;
-  --dd-sage: #2e6b4e;
-  --dd-sage-bg: #e6f4ec;
+  --dd-ink: #191820;
+  --dd-ink-2: #737783;
+  --dd-ink-muted: #737783;
+  --dd-pastel-blue: #dcecf8;
+  --dd-pastel-lavender: #f0effb;
+  --dd-pastel-slate: #f7f8fa;
+  --dd-chart-lavender: #c7b6e5;
+  --dd-sage: #397b55;
+  --dd-sage-bg: #e7f0e3;
   --dd-err: #9e3e26;
   --dd-err-bg: #fcebe6;
 

@@ -1,20 +1,20 @@
 /* Modern Light Overview Page (Stitch Design System) */
 .ov-modern-shell {
   --ov-canvas: #ffffff;
-  --ov-slate: #f7f9fb;
-  --ov-slate-hover: #f1f4f8;
+  --ov-slate: #fafafc;
+  --ov-slate-hover: #f7f8fa;
   --ov-border: #eaecef;
-  --ov-ink: #1c1c1c;
-  --ov-ink-2: #525760;
-  --ov-ink-muted: #5f6672;
-  --ov-pastel-blue: #e3f5ff;
-  --ov-pastel-lavender: #edeefc;
-  --ov-chart-lavender: #95a4fc;
+  --ov-ink: #191820;
+  --ov-ink-2: #737783;
+  --ov-ink-muted: #737783;
+  --ov-pastel-blue: #dcecf8;
+  --ov-pastel-lavender: #f0effb;
+  --ov-chart-lavender: #c7b6e5;
   --ov-chart-mint: #baedbd;
   --ov-chart-sky: #b1e3ff;
   --ov-chart-steel: #a8c5da;
-  --ov-sage: #2e6b4e;
-  --ov-sage-bg: #e6f4ec;
+  --ov-sage: #397b55;
+  --ov-sage-bg: #e7f0e3;
   --ov-amber: #8a5a12;
   --ov-amber-bg: #fef3dc;
   --ov-err: #9e3e26;
