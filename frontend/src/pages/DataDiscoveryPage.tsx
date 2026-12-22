@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { AlertCircle, Info, RefreshCw, Search } from 'lucide-react'
+import { AlertCircle, RefreshCw, Search } from 'lucide-react'
 import { EmptyState } from '../components/EmptyState'
 import { getAssetDetail, listAssets } from '../services/api'
 import type { AssetDetail, AssetLineageRef, AssetSummary } from '../types/assets'
@@ -192,15 +192,14 @@ export function DataDiscoveryPage({
       {/* Page Header */}
       <header className="dd-header">
         <div>
-          <p className="dd-eyebrow">Data Catalog · PostgreSQL 16</p>
+          <p className="dd-eyebrow">Data Catalog</p>
           <h2 className="dd-title">Data Discovery</h2>
           <p className="dd-subtitle">
-            Browse registered datasets, inspect technical and business metadata, review column
-            schemas, and trace upstream and downstream lineage relationships.
+            Browse registered datasets, inspect ownership and metadata, review column schemas, and
+            trace upstream and downstream relationships.
           </p>
         </div>
         <div className="dd-header-actions">
-          <span className="dd-pill-muted">Synthetic Demo Data</span>
           <button
             type="button"
             className="dd-btn-primary"
@@ -220,25 +219,11 @@ export function DataDiscoveryPage({
         </div>
       </header>
 
-      {/* Transparency Banner */}
-      <aside aria-label="Synthetic dataset disclosure" className="dd-notice">
-        <Info size={16} style={{ flexShrink: 0, marginTop: 1 }} aria-hidden="true" />
-        <p style={{ margin: 0 }}>
-          <strong>Synthetic demo dataset:</strong> Records below are stored in your local database
-          via FastAPI (<code className="dd-mono">/api/v1/assets</code>) using fictional metadata for
-          PS02 demonstration — not live production warehouse assets.
-        </p>
-      </aside>
-
       {/* Catalog Explorer Card */}
       <section className="dd-explorer">
         <div className="dd-explorer-head">
           <div className="dd-explorer-title-group">
             <h3 className="dd-explorer-title">Catalog Explorer</h3>
-            <span className="dd-status-pill">
-              <span className="dd-status-dot" aria-hidden="true" />
-              API Connected
-            </span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <span className="dd-count-label">

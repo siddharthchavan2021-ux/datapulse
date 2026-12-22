@@ -857,45 +857,10 @@ export function OverviewPage({
           </ul>
         </section>
 
-        {/* System Health & Reviewers */}
-        <section className="ov-rail-section">
-          <h3 className="ov-card-title">System &amp; Reviewers</h3>
-          <div className="ov-sys-box">
-            <div className="ov-sys-row">
-              <span style={{ color: '#525760' }}>FastAPI</span>
-              <span
-                className="ov-mono"
-                style={{
-                  color: health.api.state === 'connected' ? '#2E6B4E' : '#9E3E26',
-                }}
-              >
-                {health.api.latencyMs !== null ? `${health.api.latencyMs} ms · ` : ''}
-                {health.api.state === 'connected'
-                  ? 'Online'
-                  : health.api.state === 'error'
-                    ? 'Offline'
-                    : 'Checking'}
-              </span>
-            </div>
-            <div className="ov-sys-row">
-              <span style={{ color: '#525760' }}>Database</span>
-              <span
-                className="ov-mono"
-                style={{
-                  color: health.database.state === 'connected' ? '#2E6B4E' : '#9E3E26',
-                }}
-              >
-                {health.database.latencyMs !== null ? `${health.database.latencyMs} ms · ` : ''}
-                {health.database.state === 'connected'
-                  ? 'Online'
-                  : health.database.state === 'error'
-                    ? 'Offline'
-                    : 'Checking'}
-              </span>
-            </div>
-          </div>
-
-          {reviewers.length > 0 ? (
+        {/* Reviewers */}
+        {reviewers.length > 0 ? (
+          <section className="ov-rail-section">
+            <h3 className="ov-card-title">Reviewers</h3>
             <div className="ov-rail-list">
               {reviewers.map((name, idx) => {
                 const avatarTone = idx % 3 === 0 ? 'blue' : idx % 3 === 1 ? 'lavender' : 'sage'
@@ -909,8 +874,8 @@ export function OverviewPage({
                 )
               })}
             </div>
-          ) : null}
-        </section>
+          </section>
+        ) : null}
       </aside>
     </div>
   )

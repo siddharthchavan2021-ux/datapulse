@@ -342,10 +342,9 @@ export default function App() {
 
         <footer className="app-footer">
           <span>
-            DATAPULSE <span className="footer-sep">·</span> TEAM NEXORA{' '}
-            <span className="footer-sep">·</span> WCE HACKATHON 2027 (PS02)
+            DATAPULSE <span className="footer-sep">·</span> TEAM NEXORA
           </span>
-          <span>Live backend APIs &amp; PostgreSQL · Simulated demo telemetry</span>
+          <span>Data Trust &amp; Operations</span>
         </footer>
       </div>
     </div>

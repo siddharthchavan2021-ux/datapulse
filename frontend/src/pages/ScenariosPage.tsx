@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { AlertCircle, CheckCircle2, Info, Play } from 'lucide-react'
+import { AlertCircle, CheckCircle2, Play } from 'lucide-react'
 import { EmptyState } from '../components/EmptyState'
 import {
   activateDatasetScenario,
@@ -90,27 +90,17 @@ export function ScenariosPage({ onScenarioActivated }: ScenariosPageProps = {}) 
     <div className="sc-modern-shell">
       <header className="sc-header">
         <div>
-          <p className="sc-eyebrow">Synthetic Datasets · Scenario Selector</p>
+          <p className="sc-eyebrow">Scenario Selector</p>
           <h2 className="sc-title">Scenario &amp; Dataset Selection</h2>
           <p className="sc-subtitle">
-            Pick a clean baseline or controlled failure scenario. DataPulse automatically selects
-            the required CSV dataset, highlights expected vs. actual counts, and previews the rows.
+            Pick a clean baseline or failure scenario. DataPulse automatically selects the matching
+            dataset, highlights expected vs. actual counts, and previews the rows.
           </p>
         </div>
         {activeScenario ? (
           <span className="sc-active-pill">Active: {activeScenario.name}</span>
         ) : null}
       </header>
-
-      <aside className="sc-notice" role="note">
-        <Info size={16} style={{ flexShrink: 0, marginTop: 1 }} aria-hidden="true" />
-        <p style={{ margin: 0 }}>
-          <strong>Reproducible prototype datasets:</strong> Generated from{' '}
-          <code style={{ fontFamily: 'JetBrains Mono, monospace' }}>data/generate_datasets.py</code>{' '}
-          covering all 6 core business tables (Customers, Sellers, Products, Orders, Order Items,
-          Payments) plus 6 isolated failure scenario batches.
-        </p>
-      </aside>
 
       {error ? (
         <div className="sc-preview-panel">
