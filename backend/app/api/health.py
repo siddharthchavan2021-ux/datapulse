@@ -6,7 +6,7 @@ from app.db.session import check_database_connection
 router = APIRouter(tags=["Health"])
 
 
-@router.get("/health")
+@router.api_route("/health", methods=["GET", "HEAD"])
 def health_check():
     return {"status": "ok", "service": "datapulse-api"}
 
